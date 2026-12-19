@@ -1,0 +1,22 @@
+{
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.tridentes_lendarios.ressonancia_profunda"
+  },
+  "effects": {},
+  "max_cost": {
+    "base": 60,
+    "per_level_above_first": 20
+  },
+  "max_level": 2,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 20
+  },
+  "primary_items": "tridentes_lendarios:living_abyss_trident",
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "tridentes_lendarios:living_abyss_trident",
+  "weight": 2
+}

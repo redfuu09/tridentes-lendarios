@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "R": "tridentes_lendarios:royal_gold_ingot",
+    "U": "tridentes_lendarios:lost_crown_ruby",
+    "N": "minecraft:netherite_ingot",
+    "B": "minecraft:trident",
+    "L": "minecraft:lapis_block",
+    "D": "minecraft:diamond_block"
+  },
+  "pattern": [
+    "RUR",
+    "NBN",
+    "LDL"
+  ],
+  "result": {
+    "id": "tridentes_lendarios:kings_gold_trident"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "P": "minecraft:dark_prismarine",
+    "E": "tridentes_lendarios:elder_guardian_pearl",
+    "C": "minecraft:brain_coral_block",
+    "B": "minecraft:trident",
+    "G": "minecraft:gold_block",
+    "O": "minecraft:conduit"
+  },
+  "pattern": [
+    "PEP",
+    "CBC",
+    "GOG"
+  ],
+  "result": {
+    "id": "tridentes_lendarios:royal_prismarine_trident"
+  }
+}

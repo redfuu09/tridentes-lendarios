@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "E": "minecraft:echo_shard",
+    "I": "minecraft:glow_ink_sac",
+    "A": "minecraft:amethyst_cluster"
+  },
+  "pattern": [
+    "EIE",
+    "IAI",
+    "EIE"
+  ],
+  "result": {
+    "id": "tridentes_lendarios:bioluminescent_amethyst"
+  }
+}

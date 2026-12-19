@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": "minecraft:gold_block",
+    "L": "minecraft:lapis_block",
+    "N": "minecraft:netherite_ingot"
+  },
+  "pattern": [
+    "GLG",
+    "LNL",
+    "GLG"
+  ],
+  "result": {
+    "id": "tridentes_lendarios:royal_gold_ingot"
+  }
+}

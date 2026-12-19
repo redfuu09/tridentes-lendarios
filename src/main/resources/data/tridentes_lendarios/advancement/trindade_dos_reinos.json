@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "tridentes_lendarios:kings_gold_trident"
+    },
+    "title": {
+      "translate": "advancement.tridentes_lendarios.trindade_dos_reinos"
+    },
+    "description": {
+      "translate": "advancement.tridentes_lendarios.trindade_dos_reinos.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "all": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tridentes_lendarios:royal_prismarine_trident"
+          },
+          {
+            "items": "tridentes_lendarios:kings_gold_trident"
+          },
+          {
+            "items": "tridentes_lendarios:living_abyss_trident"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "tridentes_lendarios:sussurro_no_escuro",
+  "rewards": {
+    "experience": 500
+  }
+}

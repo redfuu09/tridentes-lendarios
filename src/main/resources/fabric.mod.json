@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "tridentes_lendarios",
+  "version": "1.0.4",
+  "name": "Tridentes Lendários",
+  "description": "3 tridentes lendários: Prismarino Real, Ouro do Rei e Abismo Vivo.",
+  "authors": [
+    "redfu"
+  ],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.redfu.tridentes.TridentesMod"
+    ],
+    "client": [
+      "com.redfu.tridentes.client.TridentesClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.168.0+26.3"
+  }
+}

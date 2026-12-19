@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "tridentes_lendarios:royal_prismarine_trident"
+    },
+    "title": {
+      "translate": "advancement.tridentes_lendarios.herdeiro_das_mares"
+    },
+    "description": {
+      "translate": "advancement.tridentes_lendarios.herdeiro_das_mares.desc"
+    },
+    "frame": "task",
+    "background": "minecraft:gui/advancements/backgrounds/adventure",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tridentes_lendarios:royal_prismarine_trident"
+          }
+        ]
+      }
+    }
+  }
+}

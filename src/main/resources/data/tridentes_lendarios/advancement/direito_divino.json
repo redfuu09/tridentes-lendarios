@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "tridentes_lendarios:kings_gold_trident"
+    },
+    "title": {
+      "translate": "advancement.tridentes_lendarios.direito_divino"
+    },
+    "description": {
+      "translate": "advancement.tridentes_lendarios.direito_divino.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tridentes_lendarios:kings_gold_trident"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "tridentes_lendarios:herdeiro_das_mares"
+}
